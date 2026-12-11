@@ -1,0 +1,275 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213834,
+          33.554032,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 1,
+        "status": "Healthy",
+        "exg_score": 18.3,
+        "marker-color": "#00cc44",
+        "timestamp": "2026-12-10 20:12:40"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.21382,
+          33.55406,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 6,
+        "status": "Stressed",
+        "exg_score": 16.0,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:12:41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213808,
+          33.554084,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 5,
+        "status": "Stressed",
+        "exg_score": 6.5,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:12:41"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213774,
+          33.554152,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 7,
+        "status": "Stressed",
+        "exg_score": 17.6,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:12:44"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213774,
+          33.554152,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 9,
+        "status": "Stressed",
+        "exg_score": 15.2,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:12:44"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213576,
+          33.554548,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 27,
+        "status": "Stressed",
+        "exg_score": 10.6,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:12:57"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213412,
+          33.554876,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 37,
+        "status": "Stressed",
+        "exg_score": 8.0,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:09"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213124,
+          33.555452,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 56,
+        "status": "Stressed",
+        "exg_score": 14.7,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.21311,
+          33.55548,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 65,
+        "status": "Stressed",
+        "exg_score": 16.5,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213098,
+          33.555504,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 64,
+        "status": "Healthy",
+        "exg_score": 18.5,
+        "marker-color": "#00cc44",
+        "timestamp": "2026-12-10 20:13:32"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213074,
+          33.555552,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 66,
+        "status": "Stressed",
+        "exg_score": 13.2,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:34"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.21305,
+          33.5556,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 68,
+        "status": "Stressed",
+        "exg_score": 12.1,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:36"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.213026,
+          33.555648,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 70,
+        "status": "Stressed",
+        "exg_score": 12.4,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:38"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.21289,
+          33.55592,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 79,
+        "status": "Stressed",
+        "exg_score": -4.8,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:48"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.212836,
+          33.556028,
+          15.0
+        ]
+      },
+      "properties": {
+        "seedling_id": 87,
+        "status": "Stressed",
+        "exg_score": 0.3,
+        "marker-color": "#ff8800",
+        "timestamp": "2026-12-10 20:13:52"
+      }
+    }
+  ]
+}
